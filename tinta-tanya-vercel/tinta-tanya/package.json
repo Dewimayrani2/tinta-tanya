@@ -1,0 +1,9 @@
+{
+  "name": "tinta-tanya",
+  "version": "1.0.0",
+  "description": "Tutor AI untuk siswa SD/SMP/SMA - Tugas Akhir Artificial Intelligence",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
